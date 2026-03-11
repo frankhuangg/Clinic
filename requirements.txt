@@ -1,0 +1,19 @@
+# Web Framework & Linebot API
+Flask==2.2.5
+line-bot-sdk==2.4.0
+
+# Data Science & Machine Learning (疾病預測)
+pandas==2.0.3
+numpy==1.24.3
+scikit-learn==1.3.0
+
+# Natural Language Processing (Jieba 斷詞)
+jieba==0.42.1
+
+# Trend Analysis (Google 趨勢)
+pytrends==4.9.2
+requests==2.31.0
+
+# Database & Environment Variables
+PyMySQL==1.1.0
+python-dotenv==1.0.0
